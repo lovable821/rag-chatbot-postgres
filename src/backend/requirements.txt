@@ -41,7 +41,7 @@ azure-identity==1.23.1
     # via
     #   fastapi-app (pyproject.toml)
     #   azure-monitor-opentelemetry-exporter
-azure-monitor-opentelemetry==1.6.12
+azure-monitor-opentelemetry==1.8.2
     # via fastapi-app (pyproject.toml)
 azure-monitor-opentelemetry-exporter==1.0.0b40
     # via azure-monitor-opentelemetry
